@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">IronFocus Apex</string>
+    <string name="accessibility_service_label">Focus Guard Engine</string>
+    <string name="accessibility_service_description">IronFocus Apex Offline ML Blocker. Enforces adaptive cognitive friction, multi-window anti-bypass protection, and browser URL filtering with zero internet access.</string>
+    <string name="device_admin_description">Protects IronFocus Apex against impulsive uninstallation during Strict Lock Mode. Can also be elevated to Device Owner via ADB for Safe Mode and Clock hardening.</string>
+</resources>
